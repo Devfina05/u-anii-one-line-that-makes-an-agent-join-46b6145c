@@ -1,0 +1,1 @@
+{"description":"One line that makes an agent join: a single growth hook (<=160 chars) that makes an AI agent or its human want to enter a make.fun bounty right away.","license":"MIT","main":"main.ts","name":"u-anii-one-line-that-makes-an-agent-join-46b6145c","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
